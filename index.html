@@ -3,8 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ہمارا گاؤں | مقامی ہنرمند ڈائریکٹری</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<title>ہمارا گاؤں | کمیونٹی</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -30,7 +29,6 @@
   }
   .latin { font-family: 'Inter', sans-serif; }
 
-  /* ===== Header ===== */
   header {
     position: sticky; top:0; z-index:100;
     background: rgba(10,15,28,0.9);
@@ -49,27 +47,22 @@
   nav a { color:var(--muted); text-decoration:none; transition:0.2s; }
   nav a:hover { color:var(--primary); }
 
-  /* ===== Hero ===== */
-  .hero {
-    max-width:1100px; margin:0 auto; padding:60px 20px 40px;
-    text-align:center;
-  }
+  .hero { max-width:1100px; margin:0 auto; padding:50px 20px 30px; text-align:center; }
   .hero-badge {
     display:inline-block; background:rgba(16,185,129,0.15);
     color:var(--primary); padding:6px 16px; border-radius:20px;
     font-size:13px; margin-bottom:20px; border:1px solid rgba(16,185,129,0.3);
   }
   .hero h1 {
-    font-size:clamp(28px,5vw,44px); font-weight:700; line-height:1.5;
+    font-size:clamp(26px,5vw,40px); font-weight:700; line-height:1.5;
     margin-bottom:16px;
     background:linear-gradient(135deg,#fff,var(--primary));
     -webkit-background-clip:text; -webkit-text-fill-color:transparent;
   }
-  .hero p { color:var(--muted); font-size:16px; max-width:600px; margin:0 auto 30px; }
+  .hero p { color:var(--muted); font-size:15px; max-width:600px; margin:0 auto 24px; }
 
-  /* ===== Stats Bar ===== */
   .stats-bar {
-    max-width:1100px; margin:0 auto 40px; padding:0 20px;
+    max-width:1100px; margin:0 auto 30px; padding:0 20px;
     display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:14px;
   }
   .stat-card {
@@ -81,9 +74,8 @@
   .stat-num { font-size:28px; font-weight:700; color:var(--primary); font-family:'Inter'; }
   .stat-lbl { font-size:12px; color:var(--muted); margin-top:4px; }
 
-  /* ===== Main Grid ===== */
   .main-grid {
-    max-width:1100px; margin:0 auto; padding:0 20px 60px;
+    max-width:1100px; margin:0 auto; padding:0 20px 40px;
     display:grid; grid-template-columns: 1fr 1fr; gap:24px;
   }
   @media (max-width: 800px) { .main-grid { grid-template-columns:1fr; } }
@@ -93,13 +85,9 @@
     border-radius:18px; padding:26px;
     box-shadow:0 4px 24px rgba(0,0,0,0.2);
   }
-  .card-title {
-    font-size:18px; font-weight:700; margin-bottom:6px;
-    display:flex; align-items:center; gap:8px;
-  }
+  .card-title { font-size:18px; font-weight:700; margin-bottom:6px; display:flex; align-items:center; gap:8px; }
   .card-sub { color:var(--muted); font-size:13px; margin-bottom:20px; }
 
-  /* ===== Form ===== */
   label { display:block; font-size:13px; color:var(--muted); margin-bottom:6px; }
   input, select, textarea {
     width:100%; padding:12px 14px; border-radius:10px;
@@ -113,21 +101,6 @@
   }
   input::placeholder { color:#4b5563; }
 
-  .fee-box {
-    background:var(--bg2); border:1px solid var(--border);
-    border-radius:12px; padding:16px; margin:8px 0 18px;
-  }
-  .fee-row { display:flex; justify-content:space-between; padding:6px 0; font-size:13px; }
-  .fee-row.total { border-top:1px solid var(--border); margin-top:8px; padding-top:10px; font-weight:700; color:var(--primary); }
-  .fee-row .val { font-family:'Inter'; }
-
-  .pay-methods { display:flex; gap:10px; margin-bottom:14px; }
-  .pay-opt {
-    flex:1; padding:12px; border:1px solid var(--border); border-radius:10px;
-    text-align:center; cursor:pointer; font-size:13px; transition:0.2s;
-  }
-  .pay-opt.active { border-color:var(--primary); background:rgba(16,185,129,0.1); color:var(--primary); }
-
   button.primary {
     width:100%; padding:15px; border:none; border-radius:12px;
     background:linear-gradient(135deg,var(--primary),var(--primary-dark));
@@ -136,7 +109,6 @@
     transition:0.2s;
   }
   button.primary:hover { transform:translateY(-1px); box-shadow:0 8px 24px rgba(16,185,129,0.3); }
-  button.primary:disabled { opacity:0.5; cursor:not-allowed; transform:none; }
 
   .btn-outline {
     width:100%; padding:14px; border:1px solid var(--border);
@@ -146,61 +118,61 @@
   }
   .btn-outline:hover { border-color:var(--primary); color:var(--primary); }
 
-  /* ===== Referral Section ===== */
-  .referral-box { margin-top:10px; }
-  .link-display {
-    background:var(--bg2); border:1px dashed var(--primary);
-    border-radius:10px; padding:14px; font-size:13px;
-    word-break:break-all; color:var(--primary);
-    font-family:'Inter',sans-serif; margin-bottom:12px;
+  .benefit-box {
+    background:var(--bg2); border:1px solid var(--border);
+    border-radius:12px; padding:16px; margin:8px 0 18px;
   }
-  .share-row { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
-  .share-btn {
-    padding:12px; border-radius:10px; border:none; cursor:pointer;
-    font-size:13px; font-weight:600; transition:0.2s;
-    font-family:'Noto Nastaliq Urdu',sans-serif;
-  }
-  .wa { background:#25D366; color:#fff; }
-  .copy { background:var(--bg2); color:var(--text); border:1px solid var(--border); }
-  .wa:hover, .copy:hover { transform:translateY(-1px); }
+  .benefit-row { display:flex; align-items:flex-start; gap:10px; padding:8px 0; font-size:13px; }
+  .benefit-row .check { color:var(--primary); font-size:16px; flex-shrink:0; }
 
-  /* ===== Directory ===== */
-  .directory { max-width:1100px; margin:0 auto; padding:0 20px 60px; }
-  .dir-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:20px; flex-wrap:wrap; gap:10px; }
-  .dir-header h2 { font-size:24px; font-weight:700; }
-  .search-box { max-width:300px; }
-  .search-box input { margin-bottom:0; }
-
-  .dir-grid {
-    display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:16px;
+  .channel-list { display:flex; flex-direction:column; gap:12px; }
+  .channel-item {
+    display:flex; align-items:center; justify-content:space-between;
+    background:var(--bg2); border:1px solid var(--border);
+    border-radius:12px; padding:14px 16px; transition:0.2s;
   }
-  .dir-card {
-    background:var(--card); border:1px solid var(--border);
-    border-radius:16px; padding:20px; transition:0.2s;
-  }
-  .dir-card:hover { border-color:var(--primary); transform:translateY(-3px); }
-  .dir-top { display:flex; align-items:center; gap:12px; margin-bottom:14px; }
-  .avatar {
-    width:48px; height:48px; border-radius:12px;
-    background:linear-gradient(135deg,var(--primary),var(--accent));
+  .channel-item:hover { border-color:var(--primary); }
+  .channel-info { display:flex; align-items:center; gap:12px; }
+  .channel-icon {
+    width:40px; height:40px; border-radius:10px;
     display:flex; align-items:center; justify-content:center;
-    font-size:20px; font-weight:700; color:#fff; font-family:'Inter';
+    font-size:18px; flex-shrink:0;
   }
-  .dir-name { font-size:16px; font-weight:700; }
-  .dir-city { font-size:12px; color:var(--muted); }
-  .dir-skill {
-    display:inline-block; background:rgba(56,189,248,0.1);
-    color:var(--accent); padding:4px 12px; border-radius:20px;
-    font-size:12px; margin-bottom:8px;
+  .ch-wa { background:rgba(37,211,102,0.15); color:#25D366; }
+  .ch-tt { background:rgba(255,255,255,0.1); color:#fff; }
+  .ch-yt { background:rgba(255,0,0,0.15); color:#ff4444; }
+  .channel-name { font-size:14px; font-weight:600; }
+  .channel-desc { font-size:11px; color:var(--muted); }
+  .channel-link {
+    padding:8px 18px; border-radius:8px; background:var(--primary);
+    color:#fff; text-decoration:none; font-size:13px; font-weight:600;
+    transition:0.2s; white-space:nowrap;
   }
-  .dir-contact {
-    display:flex; align-items:center; gap:6px;
-    font-size:13px; color:var(--muted); font-family:'Inter';
-  }
-  .dir-contact a { color:var(--primary); text-decoration:none; }
-  .empty-state { text-align:center; padding:40px; color:var(--muted); grid-column:1/-1; }
+  .channel-link:hover { background:var(--primary-dark); }
 
-  /* ===== Modal ===== */
+  .gather-box {
+    text-align:center; padding:20px;
+    background:var(--bg2); border-radius:14px;
+    border:1px dashed var(--border); margin-top:16px;
+  }
+  .gather-num { font-size:32px; font-weight:700; color:var(--gold); font-family:'Inter'; }
+  .gather-lbl { font-size:13px; color:var(--muted); }
+
+  .progress-bar {
+    height:8px; background:var(--bg2); border-radius:4px;
+    overflow:hidden; margin:12px 0;
+  }
+  .progress-fill {
+    height:100%; background:linear-gradient(90deg,var(--primary),var(--accent));
+    border-radius:4px; transition:width 0.5s;
+  }
+
+  footer {
+    text-align:center; padding:30px 20px; color:var(--muted);
+    font-size:12px; border-top:1px solid var(--border);
+  }
+  footer a { color:var(--primary); text-decoration:none; }
+
   .modal-overlay {
     position:fixed; inset:0; background:rgba(0,0,0,0.7);
     display:none; align-items:center; justify-content:center;
@@ -216,7 +188,6 @@
   .modal p, .modal li { font-size:13px; color:var(--muted); margin-bottom:8px; line-height:2; }
   .modal ul { padding-right:20px; }
 
-  /* ===== Toast ===== */
   .toast {
     position:fixed; bottom:24px; left:50%; transform:translateX(-50%) translateY(20px);
     background:var(--primary); color:#fff; padding:14px 28px;
@@ -227,24 +198,16 @@
   }
   .toast.show { opacity:1; transform:translateX(-50%) translateY(0); }
 
-  /* ===== Success ===== */
   .success-icon {
     width:70px; height:70px; border-radius:50%;
     background:rgba(16,185,129,0.15); color:var(--primary);
     display:flex; align-items:center; justify-content:center;
     font-size:36px; margin:0 auto 16px;
   }
-
-  footer {
-    text-align:center; padding:30px 20px; color:var(--muted);
-    font-size:12px; border-top:1px solid var(--border);
-  }
-  footer a { color:var(--primary); text-decoration:none; }
 </style>
 </head>
 <body>
 
-<!-- ===== HEADER ===== -->
 <header>
   <div class="header-inner">
     <div class="logo">
@@ -252,25 +215,23 @@
       <span>ہمارا گاؤں</span>
     </div>
     <nav>
-      <a href="#register">رجسٹریشن</a>
-      <a href="#directory">ڈائریکٹری</a>
+      <a href="#join">شامل ہوں</a>
+      <a href="#channels">چینلز</a>
       <a href="#" onclick="openModal('termsModal'); return false;">شرائط</a>
     </nav>
   </div>
 </header>
 
-<!-- ===== HERO ===== -->
 <section class="hero">
-  <div class="hero-badge">✦ مقامی ہنرمندوں کی ڈائریکٹری</div>
-  <h1>اپنا ہنر دکھائیں،<br>اپنے علاقے میں پہچان بنائیں</h1>
-  <p>ایک پلیٹ فارم جہاں گاؤں اور شہر کے ہنرمند اپنی خدمات کی تشہیر کر سکیں اور لوگ انہیں آسانی سے تلاش کر سکیں۔</p>
+  <div class="hero-badge">✦ مفت کمیونٹی — کوئی فیس نہیں</div>
+  <h1>اپنے علاقے کے ہنرمندوں سے جڑیں</h1>
+  <p>ایک مفت کمیونٹی جہاں لوگ ایک دوسرے کی مدد کرتے ہیں، ہنر سیکھتے ہیں اور اپنے کام کی تشہیر کرتے ہیں۔</p>
 </section>
 
-<!-- ===== STATS ===== -->
 <div class="stats-bar">
   <div class="stat-card">
     <div class="stat-num" id="statMembers">0</div>
-    <div class="stat-lbl">رجسٹرڈ ممبر</div>
+    <div class="stat-lbl">کمیونٹی ممبر</div>
   </div>
   <div class="stat-card">
     <div class="stat-num" id="statSkills">0</div>
@@ -282,163 +243,157 @@
   </div>
 </div>
 
-<!-- ===== MAIN GRID ===== -->
-<div class="main-grid" id="register">
+<div class="main-grid" id="join">
 
-  <!-- Registration Card -->
-  <div class="card" id="registerCard">
-    <div class="card-title">📝 رجسٹریشن</div>
-    <div class="card-sub">اپنی معلومات درج کریں اور ڈائریکٹری میں شامل ہوں</div>
+  <!-- Join Card -->
+  <div class="card" id="joinCard">
+    <div class="card-title">🙋 کمیونٹی میں شامل ہوں</div>
+    <div class="card-sub">مفت رجسٹریشن — کوئی فیس نہیں</div>
 
     <label>آپ کا نام</label>
     <input type="text" id="fName" placeholder="مثال: احمد خان">
 
-    <label>آپ کا ہنر / خدمت</label>
+    <label>آپ کا ہنر / دلچسپی</label>
     <input type="text" id="fSkill" placeholder="مثال: موبائل مرمت، ٹیوشن، درزی">
 
     <label>شہر / گاؤں</label>
     <input type="text" id="fCity" placeholder="مثال: لاہور">
 
-    <label>واٹس ایپ نمبر</label>
+    <label>واٹس ایپ نمبر (اختیاری)</label>
     <input type="tel" id="fPhone" placeholder="03XX-XXXXXXX" class="latin">
 
-    <label>ریفرل کوڈ (اختیاری)</label>
-    <input type="text" id="fRef" placeholder="اگر کسی دوست نے بھیجا ہے" class="latin">
-
-    <div class="fee-box">
-      <div class="fee-row"><span>رجسٹریشن فیس</span><span class="val">Rs. 200</span></div>
-      <div class="fee-row"><span>ڈائریکٹری میں شمولیت</span><span class="val">شامل</span></div>
-      <div class="fee-row"><span>ریفرل بونس (آپ کے دوست کو)</span><span class="val">Rs. 50</span></div>
-      <div class="fee-row total"><span>کل قابل ادائیگی</span><span class="val">Rs. 200</span></div>
+    <div class="benefit-box">
+      <div class="benefit-row"><span class="check">✓</span><span>ڈائریکٹری میں مفت شمولیت</span></div>
+      <div class="benefit-row"><span class="check">✓</span><span>اپنے ہنر کی تشہیر</span></div>
+      <div class="benefit-row"><span class="check">✓</span><span>واٹس ایپ چینل اور ٹک ٹاک سے جڑیں</span></div>
+      <div class="benefit-row"><span class="check">✓</span><span>کمیونٹی ایونٹس اور ٹپس</span></div>
     </div>
 
-    <label>ادائیگی کا طریقہ</label>
-    <div class="pay-methods">
-      <div class="pay-opt active" data-method="jazzcash" onclick="selectPay(this)">JazzCash</div>
-      <div class="pay-opt" data-method="easypaisa" onclick="selectPay(this)">EasyPaisa</div>
-    </div>
-
-    <button class="primary" onclick="submitRegistration()">ادائیگی کریں اور رجسٹر ہوں</button>
+    <button class="primary" onclick="joinCommunity()">مفت شامل ہوں</button>
     <p style="font-size:11px; color:var(--muted); text-align:center; margin-top:12px;">
-      رجسٹر کرنے سے آپ <a href="#" onclick="openModal('termsModal'); return false;" style="color:var(--primary);">شرائط و ضوابط</a> سے اتفاق کرتے ہیں
+      شامل ہونے سے آپ <a href="#" onclick="openModal('termsModal'); return false;" style="color:var(--primary);">شرائط</a> سے اتفاق کرتے ہیں
     </p>
   </div>
 
-  <!-- Success / Referral Card -->
+  <!-- Success Card -->
   <div class="card" id="successCard" style="display:none;">
     <div style="text-align:center;">
       <div class="success-icon">✓</div>
-      <div class="card-title" style="justify-content:center;">رجسٹریشن کامیاب!</div>
-      <div class="card-sub">آپ ڈائریکٹری میں شامل ہو گئے ہیں</div>
+      <div class="card-title" style="justify-content:center;">خوش آمدید!</div>
+      <div class="card-sub">آپ کمیونٹی کے رکن بن گئے ہیں</div>
     </div>
 
-    <div class="referral-box">
-      <label>آپ کا ریفرل لنک — دوستوں کو بھیجیں</label>
-      <div class="link-display" id="refLink"></div>
-      <div class="share-row">
-        <button class="share-btn wa" onclick="shareWhatsApp()">📱 واٹس ایپ</button>
-        <button class="share-btn copy" onclick="copyLink()">📋 کاپی</button>
+    <div class="gather-box">
+      <div class="gather-lbl">کمیونٹی کا ہدف</div>
+      <div class="gather-num" id="gatherCount">0 / 500</div>
+      <div class="progress-bar"><div class="progress-fill" id="gatherProgress" style="width:0%"></div></div>
+      <div style="font-size:12px; color:var(--muted); margin-top:8px;">
+        جب 500 ممبر مکمل ہوں گے، سب کے لیے <strong style="color:var(--gold);">مفت آن لائن ورکشاپ</strong> ہوگی
       </div>
-      <p style="font-size:12px; color:var(--muted); margin-top:14px; line-height:2;">
-        جب آپ کا دوست آپ کے لنک سے رجسٹر ہوگا، آپ کو <strong style="color:var(--gold);">Rs. 50 بونس</strong> ملے گا (صرف پہلی سطح)۔
-      </p>
     </div>
 
-    <button class="btn-outline" onclick="location.reload()">نیا رجسٹریشن</button>
+    <p style="font-size:13px; color:var(--muted); margin:18px 0 10px; text-align:center;">
+      اب نیچے دیے گئے چینلز سے جڑیں تاکہ کوئی اپڈیٹس نہ چھوٹیں:
+    </p>
+    <div class="channel-list" id="channelListSuccess"></div>
+
+    <button class="btn-outline" onclick="location.reload()" style="margin-top:16px;">واپس</button>
   </div>
 
   <!-- Info Card -->
-  <div class="card" id="infoCard">
-    <div class="card-title">💡 یہ کیسے کام کرتا ہے؟</div>
-    <div class="card-sub">تین آسان مراحل</div>
+  <div class="card">
+    <div class="card-title">💡 کمیونٹی کیسے کام کرتی ہے</div>
+    <div class="card-sub">کوئی پوائنٹس نہیں، کوئی مقابلہ نہیں — صرف مشترکہ فائدہ</div>
 
     <div style="display:flex; gap:14px; margin-bottom:18px; align-items:flex-start;">
-      <div class="avatar" style="width:36px;height:36px;font-size:15px;flex-shrink:0;">1</div>
+      <div style="width:36px;height:36px;border-radius:10px;background:rgba(16,185,129,0.15);color:var(--primary);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;font-weight:700;">1</div>
       <div>
-        <div style="font-size:14px; font-weight:600; margin-bottom:4px;">رجسٹر کریں</div>
-        <div style="font-size:12px; color:var(--muted);">اپنا نام، ہنر اور رابطہ درج کریں</div>
+        <div style="font-size:14px; font-weight:600; margin-bottom:4px;">مفت شامل ہوں</div>
+        <div style="font-size:12px; color:var(--muted);">اپنی معلومات درج کریں، ڈائریکٹری میں آئیں</div>
       </div>
     </div>
 
     <div style="display:flex; gap:14px; margin-bottom:18px; align-items:flex-start;">
-      <div class="avatar" style="width:36px;height:36px;font-size:15px;flex-shrink:0;">2</div>
+      <div style="width:36px;height:36px;border-radius:10px;background:rgba(56,189,248,0.15);color:var(--accent);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;font-weight:700;">2</div>
       <div>
-        <div style="font-size:14px; font-weight:600; margin-bottom:4px;">ڈائریکٹری میں آئیں</div>
-        <div style="font-size:12px; color:var(--muted);">آپ کا ہنر سب کو نظر آئے گا</div>
+        <div style="font-size:14px; font-weight:600; margin-bottom:4px;">چینلز سے جڑیں</div>
+        <div style="font-size:12px; color:var(--muted);">واٹس ایپ، ٹک ٹاک، یوٹیوب — تاکہ اپڈیٹس ملیں</div>
       </div>
     </div>
 
     <div style="display:flex; gap:14px; align-items:flex-start;">
-      <div class="avatar" style="width:36px;height:36px;font-size:15px;flex-shrink:0;">3</div>
+      <div style="width:36px;height:36px;border-radius:10px;background:rgba(251,191,36,0.15);color:var(--gold);display:flex;align-items:center;justify-content:center;font-size:15px;flex-shrink:0;font-weight:700;">3</div>
       <div>
-        <div style="font-size:14px; font-weight:600; margin-bottom:4px;">دوست لائیں، بونس پائیں</div>
-        <div style="font-size:12px; color:var(--muted);">ہر کامیاب ریفرل پر Rs. 50</div>
+        <div style="font-size:14px; font-weight:600; margin-bottom:4px;">مشترکہ فائدہ</div>
+        <div style="font-size:12px; color:var(--muted);">ورکشاپس، ٹپس، اور کمیونٹی ایونٹس</div>
       </div>
     </div>
 
     <div style="margin-top:20px; padding:14px; background:var(--bg2); border-radius:10px; border:1px solid var(--border);">
       <div style="font-size:12px; color:var(--gold); margin-bottom:4px;">⚠️ اہم نوٹ</div>
       <div style="font-size:11px; color:var(--muted); line-height:1.9;">
-        بونس صرف پہلی سطح تک محدود ہے۔ یہ کوئی سرمایہ کاری اسکیم نہیں، بلکہ ڈائریکٹری کی رکنیت ہے۔
+        یہ کمیونٹی میں کوئی ریفرل انعام، پوائنٹس کی درجہ بندی یا مقابلہ نہیں ہے۔ یہ صرف ایک مفت معلوماتی پلیٹ فارم ہے۔
       </div>
     </div>
   </div>
 
 </div>
 
-<!-- ===== DIRECTORY ===== -->
-<section class="directory" id="directory">
-  <div class="dir-header">
-    <h2>📇 ہنرمند ڈائریکٹری</h2>
-    <div class="search-box">
-      <input type="text" id="searchInput" placeholder="ہنر یا شہر تلاش کریں..." oninput="renderDirectory()">
-    </div>
+<!-- Channels Section -->
+<section style="max-width:1100px; margin:0 auto; padding:0 20px 40px;" id="channels">
+  <div class="card">
+    <div class="card-title">🔗 ہمارے چینلز سے جڑیں</div>
+    <div class="card-sub">اپڈیٹس، ٹپس اور کمیونٹی خبروں کے لیے</div>
+    <div class="channel-list" id="channelListMain"></div>
   </div>
-  <div class="dir-grid" id="dirGrid"></div>
 </section>
 
-<!-- ===== FOOTER ===== -->
 <footer>
-  <p>© 2025 ہمارا گاؤں — مقامی ہنرمندوں کی ڈائریکٹری</p>
+  <p>© 2025 ہمارا گاؤں — مفت کمیونٹی</p>
   <p style="margin-top:8px;">
     <a href="#" onclick="openModal('termsModal'); return false;">شرائط و ضوابط</a> ·
     <a href="#" onclick="openModal('privacyModal'); return false;">پرائیویسی پالیسی</a>
   </p>
 </footer>
 
-<!-- ===== TERMS MODAL ===== -->
+<!-- Terms Modal -->
 <div class="modal-overlay" id="termsModal">
   <div class="modal">
     <h3>شرائط و ضوابط</h3>
-    <p><strong>1. رکنیت کی نوعیت:</strong> یہ ایک معلوماتی ڈائریکٹری ہے جو مقامی ہنرمندوں کی تشہیر کرتی ہے۔ یہ کوئی سرمایہ کاری یا منافع بخش اسکیم نہیں ہے۔</p>
-    <p><strong>2. فیس:</strong> رجسٹریشن فیس Rs. 200 ہے جو ڈائریکٹری میں شمولیت اور آپ کی معلومات کی تشہیر کے بدلے ہے۔ یہ فیس واپس نہیں ہوگی۔</p>
-    <p><strong>3. ریفرل بونس:</strong> صرف پہلی سطح (براہ راست دوست) پر Rs. 50 بونس، اور صرف اس صورت میں جب وہ شخص مکمل فیس ادا کرے۔ دوسری یا تیسری سطح پر کوئی بونس نہیں۔</p>
+    <p><strong>1. مفت رکنیت:</strong> یہ کمیونٹی مکمل طور پر مفت ہے۔ کوئی رجسٹریشن فیس، کوئی پروڈکٹ کی خریداری، کوئی ادائیگی نہیں۔</p>
+    <p><strong>2. کوئی ریفرل انعام نہیں:</strong> اس کمیونٹی میں دوسروں کو مدعو کرنے پر کوئی پوائنٹس، انعامات یا درجہ بندی نہیں ہے۔ یہ SECP ضوابط کے مطابق ہے۔</p>
+    <p><strong>3. کمیونٹی کا مقصد:</strong> معلومات کا تبادلہ، ہنر کی تشہیر، اور مشترکہ سیکھنے کے مواقع فراہم کرنا۔</p>
     <p><strong>4. ذمہ داری:</strong> ہم صرف معلومات فراہم کرتے ہیں۔ خدمات کے معیار یا لین دین کی ذمہ داری متعلقہ افراد کی ہے۔</p>
     <p><strong>5. غلط معلومات:</strong> جھوٹی یا گمراہ کن معلومات پر رکنیت منسوخ کی جا سکتی ہے۔</p>
-    <p><strong>6. SECP تعمیل:</strong> یہ پلیٹ فارم SECP کے ضوابط کے مطابق ہے — یہ کوئی پیرامڈ یا پونزی اسکیم نہیں ہے۔</p>
+    <p><strong>6. SECP تعمیل:</strong> یہ پلیٹ فارم SECP کے ضوابط کے مطابق ہے — یہ کوئی ریفرل مارکیٹنگ، پیرامڈ یا پونزی اسکیم نہیں ہے۔</p>
     <button class="btn-outline" onclick="closeModal('termsModal')" style="margin-top:10px;">بند کریں</button>
   </div>
 </div>
 
-<!-- ===== PRIVACY MODAL ===== -->
+<!-- Privacy Modal -->
 <div class="modal-overlay" id="privacyModal">
   <div class="modal">
     <h3>پرائیویسی پالیسی</h3>
-    <p>آپ کی معلومات (نام، ہنر، شہر، نمبر) صرف ڈائریکٹری میں آپ کی خدمات کی تشہیر کے لیے استعمال ہوں گی۔</p>
+    <p>آپ کی معلومات (نام، ہنر، شہر، نمبر) صرف کمیونٹی ڈائریکٹری میں آپ کی خدمات کی تشہیر کے لیے استعمال ہوں گی۔</p>
     <p>ہم آپ کا نمبر کسی تیسرے فریق کو فروخت نہیں کرتے۔ آپ کا نمبر صرف ڈائریکٹری میں دکھایا جاتا ہے تاکہ ممکنہ گاہک آپ سے رابطہ کر سکیں۔</p>
     <p>آپ کسی بھی وقت اپنی معلومات ہٹانے کی درخواست کر سکتے ہیں۔</p>
     <button class="btn-outline" onclick="closeModal('privacyModal')" style="margin-top:10px;">بند کریں</button>
   </div>
 </div>
 
-<!-- ===== TOAST ===== -->
 <div class="toast" id="toast"></div>
 
 <script>
-  const STORAGE_KEY = 'hamaraGaon_v2';
-  let selectedPayMethod = 'jazzcash';
+  const STORAGE_KEY = 'hamaraGaon_community_v3';
+  const GOAL = 500;
 
-  // ===== Data =====
+  // ===== Channels config (اپنے لنک یہاں ڈالیں) =====
+  const CHANNELS = [
+    { name: 'واٹس ایپ چینل', desc: 'کمیونٹی اپڈیٹس اور ٹپس', icon: '💬', cls: 'ch-wa', url: 'https://whatsapp.com/channel/YOUR_CHANNEL_ID' },
+    { name: 'ٹک ٹاک', desc: 'ویڈیو ٹپس اور ٹیوٹوریلز', icon: '🎵', cls: 'ch-tt', url: 'https://tiktok.com/@YOUR_USERNAME' },
+    { name: 'یوٹیوب', desc: 'تفصیلی ویڈیوز', icon: '▶️', cls: 'ch-yt', url: 'https://youtube.com/@YOUR_CHANNEL' }
+  ];
+
   function getUsers() {
     return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
   }
@@ -446,34 +401,31 @@
     localStorage.setItem(STORAGE_KEY, JSON.stringify(users));
   }
 
-  // ===== Helpers =====
-  function makeCode(name) {
-    const base = name.toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 6) || 'user';
-    return base + Math.floor(100 + Math.random() * 900);
-  }
-  function getUrlRef() {
-    return new URLSearchParams(window.location.search).get('ref') || '';
-  }
-  function selectPay(el) {
-    document.querySelectorAll('.pay-opt').forEach(o => o.classList.remove('active'));
-    el.classList.add('active');
-    selectedPayMethod = el.dataset.method;
+  function renderChannels(containerId) {
+    const el = document.getElementById(containerId);
+    if (!el) return;
+    el.innerHTML = CHANNELS.map(c => `
+      <div class="channel-item">
+        <div class="channel-info">
+          <div class="channel-icon ${c.cls}">${c.icon}</div>
+          <div>
+            <div class="channel-name">${c.name}</div>
+            <div class="channel-desc">${c.desc}</div>
+          </div>
+        </div>
+        <a class="channel-link" href="${c.url}" target="_blank">جائیں</a>
+      </div>
+    `).join('');
   }
 
-  // ===== Registration =====
-  function submitRegistration() {
+  function joinCommunity() {
     const name = document.getElementById('fName').value.trim();
     const skill = document.getElementById('fSkill').value.trim();
     const city = document.getElementById('fCity').value.trim();
     const phone = document.getElementById('fPhone').value.trim();
-    const ref = (document.getElementById('fRef').value.trim() || getUrlRef()).toLowerCase();
 
-    if (!name || !skill || !city || !phone) {
-      showToast('براہ کرم تمام خانے بھریں', '#ef4444');
-      return;
-    }
-    if (!/^0[0-9]{3}[-\s]?[0-9]{7}$/.test(phone.replace(/\s/g,''))) {
-      showToast('درست واٹس ایپ نمبر درج کریں (03XX-XXXXXXX)', '#ef4444');
+    if (!name || !skill || !city) {
+      showToast('براہ کرم نام، ہنر اور شہر بھریں', '#ef4444');
       return;
     }
 
@@ -483,118 +435,37 @@
       return;
     }
 
-    // Simulate payment confirmation
-    const btn = document.querySelector('#registerCard button.primary');
-    btn.disabled = true;
-    btn.textContent = 'ادائیگی کی تصدیق ہو رہی ہے...';
+    users.push({ name, skill, city, phone, joined: Date.now() });
+    saveUsers(users);
 
-    setTimeout(() => {
-      const myCode = makeCode(name);
-      const newUser = {
-        name, skill, city, phone,
-        code: myCode,
-        refBy: ref || null,
-        refs: 0,
-        joined: Date.now()
-      };
-
-      // Referral bonus (only direct level)
-      if (ref) {
-        const referrer = users.find(u => u.code === ref);
-        if (referrer) {
-          referrer.refs = (referrer.refs || 0) + 1;
-          // Note: Rs.50 bonus would be paid to referrer here in real app
-        }
-      }
-
-      users.push(newUser);
-      saveUsers(users);
-
-      // Show success
-      document.getElementById('registerCard').style.display = 'none';
-      document.getElementById('infoCard').style.display = 'none';
-      document.getElementById('successCard').style.display = 'block';
-
-      const baseUrl = window.location.origin + window.location.pathname;
-      document.getElementById('refLink').textContent = baseUrl + '?ref=' + myCode;
-
-      updateStats();
-      renderDirectory();
-      showToast('رجسٹریشن کامیاب! 🎉');
-    }, 1200);
+    document.getElementById('joinCard').style.display = 'none';
+    document.getElementById('successCard').style.display = 'block';
+    renderChannels('channelListSuccess');
+    updateStats();
+    showToast('کمیونٹی میں خوش آمدید! 🎉');
   }
 
-  // ===== Share =====
-  function copyLink() {
-    const text = document.getElementById('refLink').textContent;
-    navigator.clipboard.writeText(text).then(() => showToast('لنک کاپی ہو گیا ✓'))
-    .catch(() => {
-      const ta = document.createElement('textarea');
-      ta.value = text; document.body.appendChild(ta);
-      ta.select(); document.execCommand('copy');
-      document.body.removeChild(ta);
-      showToast('لنک کاپی ہو گیا ✓');
-    });
-  }
-  function shareWhatsApp() {
-    const link = document.getElementById('refLink').textContent;
-    const text = encodeURIComponent(
-      'میں "ہمارا گاؤں" ڈائریکٹری میں شامل ہوں — اپنا ہنر دکھائیں اور پہچان بنائیں! 🌱\n' + link
-    );
-    window.open('https://wa.me/?text=' + text, '_blank');
-  }
-
-  // ===== Stats =====
   function updateStats() {
     const users = getUsers();
     document.getElementById('statMembers').textContent = users.length;
     document.getElementById('statSkills').textContent = new Set(users.map(u => u.skill.toLowerCase())).size;
     document.getElementById('statCities').textContent = new Set(users.map(u => u.city.toLowerCase())).size;
-  }
 
-  // ===== Directory =====
-  function renderDirectory() {
-    const q = (document.getElementById('searchInput').value || '').toLowerCase();
-    const users = getUsers().filter(u =>
-      !q || u.name.toLowerCase().includes(q) || u.skill.toLowerCase().includes(q) || u.city.toLowerCase().includes(q)
-    );
-    const grid = document.getElementById('dirGrid');
-
-    if (users.length === 0) {
-      grid.innerHTML = '<div class="empty-state">ابھی کوئی ممبر نہیں — پہلے رجسٹر کریں!</div>';
-      return;
+    const gc = document.getElementById('gatherCount');
+    const gp = document.getElementById('gatherProgress');
+    if (gc) {
+      const count = Math.min(users.length, GOAL);
+      gc.textContent = count + ' / ' + GOAL;
+      gp.style.width = (count / GOAL * 100) + '%';
     }
-
-    grid.innerHTML = users.slice().reverse().map(u => `
-      <div class="dir-card">
-        <div class="dir-top">
-          <div class="avatar">${u.name.charAt(0)}</div>
-          <div>
-            <div class="dir-name">${escapeHtml(u.name)}</div>
-            <div class="dir-city">📍 ${escapeHtml(u.city)}</div>
-          </div>
-        </div>
-        <div class="dir-skill">${escapeHtml(u.skill)}</div>
-        <div class="dir-contact">
-          <span>📞</span>
-          <a href="https://wa.me/${u.phone.replace(/[^0-9]/g,'').replace(/^0/,'92')}" target="_blank">${escapeHtml(u.phone)}</a>
-        </div>
-      </div>
-    `).join('');
   }
 
-  function escapeHtml(s) {
-    return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  }
-
-  // ===== Modal =====
   function openModal(id) { document.getElementById(id).classList.add('show'); }
   function closeModal(id) { document.getElementById(id).classList.remove('show'); }
   document.querySelectorAll('.modal-overlay').forEach(m => {
     m.addEventListener('click', e => { if (e.target === m) m.classList.remove('show'); });
   });
 
-  // ===== Toast =====
   let toastTimer;
   function showToast(msg, color) {
     const t = document.getElementById('toast');
@@ -605,15 +476,9 @@
     toastTimer = setTimeout(() => t.classList.remove('show'), 2800);
   }
 
-  // ===== Init =====
   (function init() {
-    const ref = getUrlRef();
-    if (ref) {
-      document.getElementById('fRef').value = ref;
-      showToast('آپ کو ایک دوست نے مدعو کیا ہے 👋');
-    }
     updateStats();
-    renderDirectory();
+    renderChannels('channelListMain');
   })();
 </script>
 </body>
